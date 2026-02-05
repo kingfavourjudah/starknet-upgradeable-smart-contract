@@ -1,0 +1,14 @@
+[package]
+name = "havilah_upgradeable"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = "2.9.2"
+
+[dev-dependencies]
+snforge_std = { git = "https://github.com/foundry-rs/starknet-foundry", tag = "v0.50.0" }
+
+[[target.starknet-contract]]
+casm = true
+build-external-contracts = ["havilah_upgradeable::havilah_v0::HavilahV0", "havilah_upgradeable::havilah_v1::HavilahV1"]
